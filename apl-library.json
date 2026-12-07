@@ -1,0 +1,20 @@
+{
+  "name": "flask_alembic",
+  "package": "Flask-Alembic",
+  "version": "1.0.0",
+  "title": "مكتبة flask_alembic — مكتبة flask_alembic للغة APL للغة APL",
+  "description": "مكتبة flask_alembic للغة APL. كلمات عربية للغة APL تلف حزمة flask_alembic.",
+  "entry": "flask_alembic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Alembic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_alembic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_alembic"
+}
